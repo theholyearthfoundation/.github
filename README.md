@@ -28,8 +28,10 @@
 | <img src="assets/icons/file-text.svg" width="16" height="16" alt=""> | [`profile/`](profile/) | The profile page and its banners. Its `README.md` is also mirrored to the portal, so its pictures use full addresses. |
 | <img src="assets/icons/user-plus.svg" width="16" height="16" alt=""> | [`ONBOARDING.md`](ONBOARDING.md) | The welcome for a new member |
 | <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute |
+| <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`COACH.md`](COACH.md) | for a helper or a person arriving: who looks after this home, how a change travels, what a helper never does |
+| <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTACTS.md`](CONTACTS.md) | who to reach for what, from this home's public pages |
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | The default security policy for any repository here without its own |
-| <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> | [`decks/`](decks/) | The welcome deck |
+| <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> | [`decks/`](decks/) | The welcome deck; and [how a helper works here](decks/for-the-community.marp.pdf) ([source](decks/for-the-community.marp.md)) |
 | <img src="assets/icons/globe.svg" width="16" height="16" alt=""> | [`SOCIAL-PREVIEWS.md`](SOCIAL-PREVIEWS.md) | Refreshing the share cards of the foundation's Pages sites |
 | <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | The marks and the licences |
 
